@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Educa - Tire suas dúvidas sobre APIs</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div class="logo">
+        <span class="logo-icon">🔌</span>
+        <span class="logo-text">API Educa</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#conceitos">Conceitos</a>
+        <a href="#glossario">Glossário</a>
+        <a href="#chat">Chat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Aprenda sobre APIs de forma simples</h1>
+        <p class="hero-subtitle">
+          Uma plataforma educacional para entender APIs REST, GraphQL, autenticação,
+          verbos HTTP e muito mais. Use o chat abaixo para tirar suas dúvidas!
+        </p>
+        <a href="#chat" class="btn-primary">Ir para o chat</a>
+      </div>
+    </section>
+
+    <section id="conceitos" class="conceitos">
+      <h2>Principais Conceitos</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-icon">🌐</div>
+          <h3>REST</h3>
+          <p>REST é um estilo arquitetural para APIs que usa verbos HTTP e URIs para manipular recursos. Cada recurso é identificado por uma URL única.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">📊</div>
+          <h3>GraphQL</h3>
+          <p>GraphQL é uma linguagem de consulta criada pelo Facebook que permite solicitar exatamente os dados que você precisa, evitando over-fetching.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🔑</div>
+          <h3>Autenticação</h3>
+          <p>Métodos como API Keys, OAuth 2.0, JWT e Basic Auth garantem que apenas usuários autorizados acessem a API.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">📨</div>
+          <h3>Verbos HTTP</h3>
+          <p>GET, POST, PUT, PATCH e DELETE são os principais métodos HTTP que indicam a ação a ser executada em um recurso.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">⚙️</div>
+          <h3>Status Codes</h3>
+          <p>Códigos de status HTTP indicam o resultado de uma requisição: 2xx (sucesso), 3xx (redirecionamento), 4xx (erro do cliente), 5xx (erro do servidor).</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">📦</div>
+          <h3>JSON</h3>
+          <p>JSON (JavaScript Object Notation) é o formato mais comum para trocar dados entre cliente e servidor, sendo leve e legível por humanos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="glossario" class="glossario">
+      <h2>Glossário Rápido</h2>
+      <table class="glossario-table">
+        <thead>
+          <tr>
+            <th>Termo</th>
+            <th>Definição</th>
+          </tr>
+        </thead>
+        <tbody id="glossario-body">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="chat" class="chat-section">
+      <h2>Chat de Dúvidas sobre APIs</h2>
+      <p class="chat-intro">
+        Faça perguntas sobre APIs e receba respostas instantâneas. Exemplos:
+        "O que é REST?", "Como funciona o JWT?", "Quais são os status HTTP?", etc.
+      </p>
+
+      <div class="chat-container">
+        <div class="chat-messages" id="chat-messages">
+          <div class="msg msg-bot">
+            <div class="msg-avatar">🤖</div>
+            <div class="msg-bubble">
+              Olá! Sou o assistente de APIs. Posso te explicar sobre REST, GraphQL,
+              autenticação, verbos HTTP, status codes, JSON, CORS e muito mais.
+              O que você gostaria de saber?
+            </div>
+          </div>
+        </div>
+
+        <div class="chat-suggestions">
+          <button class="suggestion-chip" data-prompt="O que é uma API?">O que é uma API?</button>
+          <button class="suggestion-chip" data-prompt="O que é REST?">O que é REST?</button>
+          <button class="suggestion-chip" data-prompt="Como funciona o JWT?">Como funciona o JWT?</button>
+          <button class="suggestion-chip" data-prompt="Quais são os status HTTP?">Quais são os status HTTP?</button>
+          <button class="suggestion-chip" data-prompt="O que é CORS?">O que é CORS?</button>
+          <button class="suggestion-chip" data-prompt="Qual a diferença entre GET e POST?">GET vs POST?</button>
+        </div>
+
+        <div class="chat-input-area">
+          <input
+            type="text"
+            id="chat-input"
+            class="chat-input"
+            placeholder="Digite sua pergunta sobre APIs..."
+            autocomplete="off"
+          />
+          <button id="chat-send" class="btn-send" aria-label="Enviar">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 API Educa - Projeto educacional sobre APIs. Feito com 💡 para estudantes.</p>
+  </footer>
+
+  <script src="base-conhecimento.js"></script>
+  <script src="chat.js"></script>
+</body>
+</html>
